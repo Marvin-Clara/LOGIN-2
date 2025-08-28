@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    background: skyblue;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial;
+    color: saddlebrown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 420px;
+  }
+  
+  .card {
+    background: red;
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px salmon;
+    border: 1px solid greenyellow;
+    text-align: center;
+  }
+  
+  .card h1 {
+    margin: 0 0 18px;
+    font-size: 26px;
+    letter-spacing: 0.2px;
+    color: blue;
+  }
+  
+  .logo img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    text-align: left;
+  }
+  
+  label {
+    font-size: 14px;
+    color: blanchedalmond;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid green;
+    background: white;
+    color:black;
+    outline: none;
+  }
+  
+  input:focus {
+    border-color: aqua;
+    box-shadow: 0 0 0 3px violet;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 14px;
+    background: blue;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.05s ease, filter 0.2s ease;
+  }
+  
+  button:active {
+    transform: translateY(1px);
+  }
+  
+  .alert {
+    background: chocolate;
+    border: 1px solid yellow;
+    color: springgreen;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+  }
+  
+  .alert.success {
+    background: steelblue;
+    border: 1px solid green;
+    color: gold;
+  }
+  
+  .alert p {
+    margin: 4px 0;
+    font-size: 14px;
+  }
